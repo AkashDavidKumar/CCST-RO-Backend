@@ -1,5 +1,8 @@
 # Akash Traders Backend - E-Commerce & Service Booking Platform
 
+> [!IMPORTANT]
+> **Complete Project Specifications**: For a detailed developer guide, database schemas, complete API endpoints lists, request lifecycles, performance benchmark metrics, and hosting setup instructions, please refer to the [PROJECT_MASTER_DOCUMENTATION.md](PROJECT_MASTER_DOCUMENTATION.md) file located in the root of this repository.
+
 Akash Traders is a production-ready, highly optimized backend for a specialized local E-Commerce and Service Booking platform. The business domain focuses on **CCTV Surveillance Systems** and **RO (Reverse Osmosis) Water Purifiers**, offering a unified web experience for catalog shopping and technical service dispatches.
 
 Designed for low-resource cloud hosting (such as the Render Free Tier and Vercel Free Tier), this backend incorporates non-blocking asynchronous email queues, high-performance native cryptography, and strict file validations to achieve stability and performance.

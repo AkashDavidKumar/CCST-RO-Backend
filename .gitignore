@@ -28,7 +28,6 @@ audit_results.md
 deployment_guide.md
 api_coverage_report.md
 walkthrough.md
-PROJECT_MASTER_DOCUMENTATION.md
 
 # Postman / Newman test collections
 *.postman_collection.json
