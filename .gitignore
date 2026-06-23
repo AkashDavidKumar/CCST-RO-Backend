@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Environment configurations
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Application Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Production builds
+dist/
+build/
+
+# Code Coverage
+coverage/
+
+# Audit reports and deployment guides
+audit_results.md
+deployment_guide.md
+api_coverage_report.md
+walkthrough.md
+PROJECT_MASTER_DOCUMENTATION.md
+
+# Postman / Newman test collections
+*.postman_collection.json
+*.postman_environment.json
+run_newman.js
+
+# Load and performance test scripts
+scratch/
+tests/
+load_test_runner.js
+
+# Local documentation files
+*.local.md
